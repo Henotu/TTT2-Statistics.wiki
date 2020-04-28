@@ -6,3 +6,5 @@ You can add your own addition with help from the [Tutorial](https://github.com/H
 [ConVars](https://github.com/Henotu/TTT2-Statistics/wiki/ConVars)
 
 [Functions](https://github.com/Henotu/TTT2-Statistics/wiki/Functions)
+
+[Hooks](https://github.com/Henotu/TTT2-Statistics/wiki/Hooks)
