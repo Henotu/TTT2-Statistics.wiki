@@ -19,5 +19,5 @@ end)
 ``` 
 
 ## Info 
-
-![The size of the panel is seen in red](https://prnt.sc/s7fdzk)
+The size of the panel is seen in red
+![](https://i.imgur.com/q18wQdj.jpg)
