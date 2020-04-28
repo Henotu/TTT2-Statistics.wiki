@@ -17,3 +17,7 @@ hook.Add("StatisticsDrawGui", "unique_identifier", function(panel)
   MyLabel:SetSize(panel:GetWide(), panel:GetTall())
 end)
 ``` 
+
+## Info 
+
+![The size of the panel is seen in red](https://prnt.sc/s7fdzk)
