@@ -79,6 +79,6 @@ function GlobalFunction(visible)
 end
 
 hook.Add("TTT2FinishedLoading", "unique_Identifier", function()
-  AddYourStatisticsAddon("ButtonName", GlobalFunction)
+  AddYourStatisticsAddon("ButtonName", GlobalFunction, EntryTable)
 end)
 ```
